@@ -9,9 +9,7 @@ class conteudoString {
         texto = expressao;
     }
 
-    String getTexto() {
-        return texto;
-    }
+
 }
 
 class Pilha {
