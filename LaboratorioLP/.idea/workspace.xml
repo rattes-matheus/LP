@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9bcca0ae-74fe-4e3d-918e-2c86a056e6a3" name="Changes" comment="Alterações estruturais do git" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;rattes-matheus&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/rattes-matheus/LP.git&quot;,
+    &quot;accountId&quot;: &quot;eef3232c-b3e7-43a0-b3ce-515db4a95771&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2x0y0RCQdcMvGQ7WtNcF3Ds9MMc" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista02.p1129.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista02.p1435.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista02.p2060.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista02.p2163.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista02.p2318.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista02.p2542.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista02.p3142.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista03.p1038.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista03.p1042.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista03.p1068.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.br.cefetmg.rdc.Lista03.p1105.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Desktop/Documents/LP/LaboratorioLP&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Desktop/Documents/LP_Beecrowd_problems/src/main/java/br/cefetmg/rdc/Main.java&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Application.br.cefetmg.rdc.lista02.p1435.Main">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.cefetmg.rdc.lista02.p1245.Main" />
+      <module name="LP_Beecrowd_problems" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.cefetmg.rdc.lista02.p1245.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="br.cefetmg.rdc.lista02.p1435.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.cefetmg.rdc.lista02.p1435.Main" />
+      <module name="LP_Beecrowd_problems" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.cefetmg.rdc.lista02.p1435.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="br.cefetmg.rdc.lista02.p2163.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.cefetmg.rdc.lista02.p2163.Main" />
+      <module name="LP_Beecrowd_problems" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.cefetmg.rdc.lista02.p2163.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="br.cefetmg.rdc.lista02.p2318.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.cefetmg.rdc.lista02.p2318.Main" />
+      <module name="LP_Beecrowd_problems" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.cefetmg.rdc.lista02.p2318.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="br.cefetmg.rdc.lista02.p3142.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.cefetmg.rdc.lista02.p3142.Main" />
+      <module name="LP_Beecrowd_problems" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.cefetmg.rdc.lista02.p3142.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.br.cefetmg.rdc.lista02.p1435.Main" />
+        <item itemvalue="Application.br.cefetmg.rdc.lista02.p3142.Main" />
+        <item itemvalue="Application.br.cefetmg.rdc.lista02.p2318.Main" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.br.cefetmg.rdc.lista02.p2163.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.23774.435" />
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-IU-251.23774.435" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9bcca0ae-74fe-4e3d-918e-2c86a056e6a3" name="Changes" comment="" />
+      <created>1747089064913</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1747089064913</updated>
+      <workItem from="1747089067165" duration="1530000" />
+      <workItem from="1747173866802" duration="2909000" />
+      <workItem from="1747264445005" duration="8081000" />
+      <workItem from="1747349136425" duration="1355000" />
+      <workItem from="1747351284744" duration="5403000" />
+      <workItem from="1747433429938" duration="2057000" />
+      <workItem from="1747499772535" duration="3225000" />
+      <workItem from="1747503040158" duration="25000" />
+      <workItem from="1747784747726" duration="173000" />
+      <workItem from="1747784929844" duration="61000" />
+      <workItem from="1747785715186" duration="13000" />
+      <workItem from="1747785757391" duration="306000" />
+      <workItem from="1747786074565" duration="77000" />
+      <workItem from="1747787691048" duration="695000" />
+      <workItem from="1747867244892" duration="4653000" />
+      <workItem from="1747941807058" duration="1525000" />
+      <workItem from="1748386497257" duration="280000" />
+    </task>
+    <task id="LOCAL-00001" summary="Listas Lab">
+      <option name="closed" value="true" />
+      <created>1747786098581</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1747786098581</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Lista 03">
+      <option name="closed" value="true" />
+      <created>1747943246963</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1747943246963</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Lista 03">
+      <option name="closed" value="true" />
+      <created>1747943297720</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1747943297720</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Alterações estruturais do git">
+      <option name="closed" value="true" />
+      <created>1748386697754</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1748386697754</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Reestruturando o repositório" />
+    <MESSAGE value="Listas Lab" />
+    <MESSAGE value="Lista 03" />
+    <MESSAGE value="Alterações estruturais do git" />
+    <option name="LAST_COMMIT_MESSAGE" value="Alterações estruturais do git" />
+  </component>
+</project>
