@@ -2,16 +2,6 @@ package br.cefetmg.rdc.lista03.p1068;
 
 import java.util.Scanner;
 
-class conteudoString {
-    String texto;
-
-    void amazernaString(String expressao) {
-        texto = expressao;
-    }
-
-
-}
-
 class Pilha {
     char[] parenteses;
     int topo;
@@ -26,9 +16,28 @@ class Pilha {
         topo++;
     }
 
-    void desempilha() {
+    char desempilha() {
         if (topo > 0)
             topo--;
+
+        return parenteses[topo];
+    }
+
+    void esvaziaPilha(){
+        for (int i = 0; i < parenteses.length; i++)
+            desempilha();
+    }
+
+    int getTamanho() {
+        return topo;
+    }
+
+    boolean pilhaVazia() {
+        return getTamanho() == 0;
+    }
+
+    char getTopo(){
+        return parenteses[topo];
     }
 }
 
@@ -40,8 +49,6 @@ public class Main {
 
         while (input.hasNext()) {
             String expressao = input.nextLine();
-            conteudoString conteudo = new conteudoString();
-            conteudo.amazernaString(expressao);
 
             Pilha pilha = new Pilha();
             pilha.inicializa(expressao.length());
