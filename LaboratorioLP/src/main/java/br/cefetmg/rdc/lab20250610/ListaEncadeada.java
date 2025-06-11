@@ -11,21 +11,23 @@ public class ListaEncadeada {
         no.prox = first;
         first = no;
 
+        if (end == null)
+            end = no;
+
         size++;
     }
 
     public void inserirFim (int item){
         Node no = new Node(item);
 
-        if(estaVazia()) {
-            first = no;
-            end = no;
-        }
+        if(estaVazia())
+            inserirInicio(item);
+
         else {
             end.prox = no;
             end = no;
+            size++;
         }
-        size++;
     }
 
     public boolean inserirPosicao (int item, int posicao){
