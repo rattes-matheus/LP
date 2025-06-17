@@ -1,7 +1,5 @@
 package br.cefetmg.rdc.lab20250603;
 
-import java.util.Scanner;
-
 public class FilaCircular {
     int[] fila = new int[10];
     int first = 0, end = -1, size = 0;

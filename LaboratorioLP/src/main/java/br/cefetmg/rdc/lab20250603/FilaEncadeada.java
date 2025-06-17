@@ -1,7 +1,5 @@
 package br.cefetmg.rdc.lab20250603;
 
-import java.util.Scanner;
-
 public class FilaEncadeada {
     No inicio;
     No fim;
