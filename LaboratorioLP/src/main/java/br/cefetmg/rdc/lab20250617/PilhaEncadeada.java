@@ -1,13 +1,56 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package br.cefetmg.rdc.lab20250617;
 
-/**
- *
- * @author aluno
- */
-public class PilhaEncadeada {
-    
+public class PilhaEncadeada implements Pilha{
+    NodePilha top;
+    int size = 0;
+
+    public void empilhar(int item) {
+            NodePilha node = new NodePilha(item);
+
+        node.prox = top;
+        top = node;
+        size++;
+    }
+
+
+    public Integer desempilhar() {
+        if (estaVazia())
+            return null;
+
+        int tempValue = top.value;
+
+        top = top.prox;
+        size--;
+
+        return tempValue;
+    }
+
+
+    public Integer obterNoTopo() {
+        if (estaVazia())
+            return null;
+
+        return top.value;
+    }
+
+
+    public boolean estaVazia() {
+        return size == 0;
+    }
+
+
+    public int tamanho() {
+        return size;
+    }
+}
+
+class NodePilha {
+    int value;
+    NodePilha prox;
+
+    NodePilha(int value) {
+        this.value = value;
+        this.prox = null;
+    }
 }
