@@ -5,8 +5,18 @@ public class PilhaEncadeada implements Pilha{
     NodePilha top;
     int size = 0;
 
+    static class NodePilha {
+        int value;
+        NodePilha prox;
+
+        NodePilha(int value) {
+            this.value = value;
+            this.prox = null;
+        }
+    }
+
     public void empilhar(int item) {
-            NodePilha node = new NodePilha(item);
+        NodePilha node = new NodePilha(item);
 
         node.prox = top;
         top = node;
@@ -45,12 +55,4 @@ public class PilhaEncadeada implements Pilha{
     }
 }
 
-class NodePilha {
-    int value;
-    NodePilha prox;
 
-    NodePilha(int value) {
-        this.value = value;
-        this.prox = null;
-    }
-}

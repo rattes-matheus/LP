@@ -3,7 +3,19 @@ package br.cefetmg.rdc.lab20250617;
 public class FilaEncadeada {
     NodeFila first;
     NodeFila end;
-    int size;
+    int size = 0;
+
+
+    static class NodeFila {
+        int value;
+        NodeFila prox;
+
+        NodeFila (int value){
+            this.value = value;
+            this.prox = null;
+
+        }
+    }
 
     public void enfileirar (int valor){
         NodeFila novo = new NodeFila(valor);
@@ -54,15 +66,5 @@ public class FilaEncadeada {
 
 }
 
-class NodeFila {
-    int value;
-    NodeFila prox;
-    
-    NodeFila (int value){
-        this.value = value;
-        this.prox = null;
-               
-    }
-}
 
 

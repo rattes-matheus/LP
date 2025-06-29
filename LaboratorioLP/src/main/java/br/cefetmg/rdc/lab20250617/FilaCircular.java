@@ -15,6 +15,7 @@ public class FilaCircular {
     }
 
     public Integer desenfileirar(){
+        if (estaVazia()) return null;
         int tempValue = fila[first];
 
         first = (first + 1) % fila.length;

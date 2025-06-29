@@ -6,6 +6,18 @@ public class DequeEncadeado {
     Node end;
     int size = 0;
 
+    class Node {
+        int value;
+        Node prox;
+        Node ant;
+
+        Node (int value) {
+            this.value = value;
+            this.prox = null;
+            this.ant = null;
+        }
+    }
+
     public void inserirNoInicio (int item){
         Node no = new Node(item);
 
@@ -23,17 +35,18 @@ public class DequeEncadeado {
     }
 
     public void inserirNoFim (int item){
+        if(estaVazia()) {
+            inserirNoInicio(item);
+            return;
+        }
+
         Node no = new Node(item);
 
-        if(estaVazia())
-            inserirNoInicio(item);
+        end.prox = no;
+        no.ant = end;
+        end = no;
+        size++;
 
-        else {
-            end.prox = no;
-            no.ant = end;
-            end = no;
-            size++;
-        }
     }
 
     public Integer removerPrimeiro (){
@@ -58,6 +71,7 @@ public class DequeEncadeado {
         if (tamanho() == 1) {
             end = null;
             first = null;
+            size--;
             return tempValue;
         }
 
@@ -87,16 +101,5 @@ public class DequeEncadeado {
 
     public int tamanho(){
         return size;
-    }
-}
-
-class Node {
-    int value;
-    Node prox;
-    Node ant;
-
-    Node (int value) {
-        this.value = value;
-        this.prox = null;
     }
 }
