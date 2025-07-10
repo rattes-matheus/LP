@@ -1,13 +1,14 @@
-package br.cefetmg.rdc.lab20250617;
+package br.cefetmg.rdc.lab20250624;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
+import br.cefetmg.rdc.lab20250617.FilaEncadeada;
 
-public class FilaCircularTest {
+public class FilaEncadeadaTest {
     @Test
-    public void testFilaCircular0() {
-        System.out.println("testFilaCircular0");
-        FilaCircular fila = new FilaCircular();
+    public void testFilaEncadeada0() {
+        System.out.println("testFilaEncadeada0");
+        FilaEncadeada fila = new FilaEncadeada();
         if (!fila.estaVazia())
             fail("Era esperada fila vazia.");
         if (fila.tamanho() > 0)
@@ -18,9 +19,9 @@ public class FilaCircularTest {
     }
 
     @Test
-    public void testFilaCircular1() {
-        System.out.println("testFilaCircular1");
-        FilaCircular fila = new FilaCircular();
+    public void testFilaEncadeada1() {
+        System.out.println("testFilaEncadeada1");
+        FilaEncadeada fila = new FilaEncadeada();
         assertTrue(fila.estaVazia());
         assertEquals(0, fila.tamanho());
         assertNull(fila.obterNoInicio());
@@ -28,9 +29,9 @@ public class FilaCircularTest {
     }
 
     @Test
-    public void testFilaCircular2() {
-        System.out.println("testFilaCircular2");
-        FilaCircular fila = new FilaCircular();
+    public void testFilaEncadeada2() {
+        System.out.println("testFilaEncadeada2");
+        FilaEncadeada fila = new FilaEncadeada();
         int item = 1;
         fila.enfileirar(item);
 
@@ -45,9 +46,9 @@ public class FilaCircularTest {
     }
 
     @Test
-    public void testFilaCircular3() {
-        System.out.println("testFilaCircular3");
-        FilaCircular fila = new FilaCircular();
+    public void testFilaEncadeada3() {
+        System.out.println("testFilaEncadeada3");
+        FilaEncadeada fila = new FilaEncadeada();
         int[] itens = {1, 2};
 
         for (int i = 0, tamanho = 1; i < itens.length; i++, tamanho++) {
@@ -59,7 +60,7 @@ public class FilaCircularTest {
 
         for (int i = 0, tamanho = itens.length - 1; i < itens.length; i++, tamanho--) {
             int item = fila.desenfileirar();
-            assertEquals(itens[i], item);
+            assertEquals (itens[i], item);
             assertEquals(tamanho, fila.tamanho());
         }
 

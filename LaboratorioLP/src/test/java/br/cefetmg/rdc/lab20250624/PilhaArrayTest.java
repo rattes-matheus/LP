@@ -1,7 +1,8 @@
-package br.cefetmg.rdc.lab20250617;
+package br.cefetmg.rdc.lab20250624;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
+import br.cefetmg.rdc.lab20250617.PilhaArray;
 
 public class PilhaArrayTest {
     @Test
