@@ -21,6 +21,7 @@ public class DequeCircularTest {
             fail("Ultimo elemento deveria ser null.");
     }
 
+
     @Test
     public void testDequeCircular1() {
         System.out.println("testDequeCircular1");
