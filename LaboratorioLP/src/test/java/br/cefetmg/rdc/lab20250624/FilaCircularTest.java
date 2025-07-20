@@ -2,7 +2,7 @@ package br.cefetmg.rdc.lab20250624;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
-import br.cefetmg.rdc.lab20250617.FilaCircular;
+import br.cefetmg.rdc.lab20250715.FilaCircular;
 
 public class FilaCircularTest {
     @Test
@@ -59,7 +59,7 @@ public class FilaCircularTest {
         }
 
         for (int i = 0, tamanho = itens.length - 1; i < itens.length; i++, tamanho--) {
-            int item = fila.desenfileirar();
+            Object item = fila.desenfileirar();
             assertEquals(itens[i], item);
             assertEquals(tamanho, fila.tamanho());
         }
