@@ -6,6 +6,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
 
+
         int n = scan.nextInt();
         int quanty;
         double totalCobaias = 0, totalCoelhos = 0, totalRatos = 0, totalSapos = 0;
