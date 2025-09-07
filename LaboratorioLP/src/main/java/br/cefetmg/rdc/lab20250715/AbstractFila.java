@@ -6,7 +6,8 @@ public abstract class AbstractFila implements Fila {
     public AbstractFila(){
         tamanho = 0;
     }
-
+  
+    
     @Override
     public boolean estaVazia() {
         return tamanho == 0;
