@@ -57,9 +57,9 @@ public class PilhaArrayTest {
             assertEquals(itens[i], pilha.obterNoTopo());
         }
 
-        for (int i = itens.length - 1, tamanho = 1; i > 0; i--, tamanho--) {
+        for (int i = itens.length - 1, tamanho = itens.length - 1; i >= 0; i--, tamanho--) {
             int item = pilha.desempilhar();
-            assertEquals (itens[i], item);
+            assertEquals(itens[i], item);
             assertEquals(tamanho, pilha.tamanho());
         }
 
