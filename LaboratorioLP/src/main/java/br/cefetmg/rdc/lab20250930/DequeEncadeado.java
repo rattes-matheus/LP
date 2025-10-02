@@ -2,7 +2,7 @@
 package br.cefetmg.rdc.lab20250930;
 
 
-public class DequeEncadeado<T> implements Deque<T> {
+public class DequeEncadeado<T> implements Deque<T>  {
     Node first;
     Node end;
     int size = 0;
@@ -97,6 +97,21 @@ public class DequeEncadeado<T> implements Deque<T> {
             throw new DequeVazioException();
 
         return end.value;
+    }
+
+    public T[] mostrarElementos(){
+        if (estaVazia())
+            throw new DequeVazioException();
+
+        T[] temp = (T[])new Object[size];
+        Node no = first;
+
+        for (int i = 0; i < size; i++) {
+            temp[i] = no.value;
+            no = no.prox;
+        }
+
+        return temp;
     }
     
     

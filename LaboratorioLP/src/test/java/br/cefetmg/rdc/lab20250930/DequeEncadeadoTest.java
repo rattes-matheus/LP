@@ -33,7 +33,7 @@ public class DequeEncadeadoTest {
     @Test
     public void testDequeEncadeado1() {
         System.out.println("testDequeEncadeado1");
-        DequeEncadeado<Object> deque = new DequeEncadeado();
+        DequeEncadeado<Comparable> deque = new DequeEncadeado();
         assertTrue(deque.estaVazia());
         assertEquals(0, deque.tamanho());
         
@@ -84,5 +84,31 @@ public class DequeEncadeadoTest {
         assertEquals(0, deque.tamanho());
     }
 
-    
+    @Test
+    public void testDequeEncadeado4() {
+        System.out.println("testDequeEncadeado4");
+        DequeEncadeado<Integer> deque = new DequeEncadeado();
+
+        int[] itens = {5, 7, 1, 2, 9};
+
+        for (int i = 0; i < itens.length; i++)
+            deque.inserirNoInicio(itens[i]);
+
+        Integer[] comparableItens = {9, 2, 1, 7, 5};
+
+        assertArrayEquals(comparableItens, deque.mostrarElementos());
+    }
+
+    @Test
+    public void testDequeEncadeado5() {
+        System.out.println("testDequeEncadeado5");
+        DequeEncadeado<Integer> deque = new DequeEncadeado();
+
+        try {
+            deque.mostrarElementos();
+            fail("Deveria lançar DequeVazioException");
+        } catch (DequeVazioException ex) {
+            assertEquals("ERRO! Deque vazia", ex.getMessage());
+        }
+    }
 }

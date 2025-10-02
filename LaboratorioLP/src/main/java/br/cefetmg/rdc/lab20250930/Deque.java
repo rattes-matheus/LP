@@ -47,10 +47,13 @@ public interface Deque<T> {
      * estiver vazia.
      */    
     public T obterUltimo();
+
+    public T[] mostrarElementos();
     
     /** 
      * @return {@code false} se a deque possuir elementos.
      */
+
     public boolean estaVazia();
     
     /** 
